@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#4338ca">
-<title>市場日報｜2026-12-09</title>
+<title>市場日報｜2026-12-10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -340,18 +340,19 @@
   <h1>📊 Multi-Agent 市場日報</h1>
   <div class="meta">
     <span id="genRelative">計算中…</span>
-    <span>｜生成時間 2026-12-09 08:10:00</span>
+    <span>｜生成時間 2026-12-10 08:10:00</span>
   </div>
   <div class="badges">
-    <span class="pill-badge">📅 數據對應：12/08（二） 收盤</span>
-    <span class="pill-badge">🌍 地緣風險：中（油價高檔，無新突發事件）</span>
+    <span class="pill-badge">📅 數據對應：12/09（三） 收盤</span>
+    <span class="pill-badge">🌍 地緣風險：中（無新事件，油價仍高）</span>
     <span class="pill-badge ">➡️ 市場情緒：neutral</span>
-    <span class="pill-badge" style="background:rgba(220,38,38,.22);border-color:rgba(220,38,38,.4)" title="1. 確認的資料錯誤：網頁股市表格中的黃金期貨（GC=F，GCG27）顯示3780.5、-0.11%，依外部來源核對，12/08交易所結算價應為3797.1、+0.32%（前一結算價3784.8）。表格數字來自原始資料，這輪改不到。
-2. 殖利率區塊的「FFR判讀」不是JSON欄位，這輪無法修改，問題有三：（1）稱「市場偏向不降息」，但沒有利率期貨等定價依據；「均達門檻」也未定義門檻；（2）把避開長債、保留短券的配置建議寫在判讀區；（3）暗示財政供給推高期限溢價，與Kim-Wright期限溢價30天降8bp的數據不符。
-3. 流動性模組的Gemini綜合研判標「中性」，內文卻稱「risk-off」，兩個結論的適用範圍沒有交代清楚；D2用持平的-1bp推論「銀行不願低於IORB放款」，證據不足。該模組文字無法修改。
-4. 盤前新聞卡的「11月CPI」沒有標明國別（推斷為台灣），容易與美國總經表中12/10才公布的CPI混淆。
-5. 股市表格的「今日餘額／今日高低」實指12/08，與報告日12/09的口徑不一致，建議工程端改標實際日期。">⚠️ 本篇未完全通過三方審核</span>
-    <span class="pill-badge" style="background:rgba(217,119,6,.2);border-color:rgba(217,119,6,.4)" title="三則新聞（12/09 00:33、05:10、07:45）都晚於2026-12-08（二）台股收盤。其中外資連四天減碼台積電、11月CPI年增2.53%續破警戒線（依台股盤前要聞與發布時程推斷應為台灣CPI；美國11月CPI要到12/10才公布）屬利空，大摩看好力旺屬利多，都不可能反映在12/08的加權+0.23%、櫃買+1.42%。這是時間點不對齊，不是市場矛盾。IBM漲6.76%則是美股12/08時段已發生的走勢。">❗ 時效備註</span>
+    <span class="pill-badge" style="background:rgba(220,38,38,.22);border-color:rgba(220,38,38,.4)" title="1. 黃金表格數字有誤：網頁上的COMEX黃金（GCG27）3860.7（+1.67%）並非結算價，依外部來源核對，正確為12/09結算3801.8（+0.12%）。依此計算的金銀比81.9也可能偏高，白銀是否有相同的口徑問題待核。
+2. WTI 82.31、布蘭特90.06疑為結算後的尾盤價（外部來源隱含的前一日結算價與我方昨收一致），但外部來源Wisevoter並非一手資料，CLF27/BZG27官方結算價待人工核對。報告文字已不引用這兩個數值及價差。
+3. 流動性卡片問題（非可修正欄位）：D1用12/08的SOFR 3.91%對比升息後的IORB 4.15%，-24bp是日期錯配造成的假象，同日比較約為+1bp；D2未標示EFFR觀察日；D4仍以舊上限4.0%推算SRF，造成IORB高於SRF的矛盾，新上限應為4.25%。因此「隔夜融資正常、準備金充裕」的判讀依據不足。
+4. 殖利率區的FFR判讀仍以3.75%~4.0%推論「偏向不降息」，未反映已升息至4.0%~4.25%；推論也未區分利率預期與期限溢價，「均達門檻」未定義。
+5. 高分新聞摘要有誤：FOMC聲明一則漏掉已確認的全票升息25bp；第二則把媒體推測「可能需再升息3次」誤寫為聯準會預告。
+6. 融資與個股表的「今日」指12/09，高分新聞的「今日」指12/10，口徑不一，需工程端統一用詞。">⚠️ 本篇未完全通過三方審核</span>
+    
   </div>
 </div>
 
@@ -375,9 +376,9 @@
   <section id="summary">
     <div class="card reveal">
       <h2><span class="dot"></span>🎯 執行摘要（Master Agent 深度分析）</h2>
-      <div class="exec-box">2026-12-08（二）加權+0.23%、櫃買+1.42%，在連日risk-off後只算指數端止穩，還不是確認反轉。台積電現股-0.47%，加權小漲主要靠聯發科、鴻海、金融等其他權值股；櫃買中小型股漲幅較大，但個股分化。上市外資賣超249.46億，美股時段費半-0.65%、台積電ADR-0.93%，半導體權值仍弱。VIX 21.83（-6.15%）回落、HYG微升，未見全面避險。背景是10年期殖利率5.01%、實質殖利率2.89%（12/07）在近一年高位，對長債、高估值科技股與黃金形成壓力，並支撐美元；但這屬慢變背景，不決定單日方向。短線導火線是美東12/09公布的FOMC決議（台灣時間12/10凌晨，本報告發布時尚未公布），措辭偏鷹或偏軟會先反映在美債、美元、科技股與黃金。注意：外資減碼台積電、台灣11月CPI、IBM獲調升目標價等新聞，都在12/08台股收盤後才發布，尚未反映在12/08台股價格。</div>
+      <div class="exec-box">主軸：通膨偏高、就業轉弱，Fed仍升息。10月核心PCE年增3.26%（前值3.14%），11月非農-6k，Fed仍於12/09全票升息25bp至4.0%~4.25%，媒體評論認為可能還需再升息。傳導有三：一、利率高檔壓抑股票估值，ERP已為負（沿用11/23舊CAPE），台美科技股對利率最敏感。二、會後10年期即時殖利率回落6.7bp至4.937%，帶動費半+3.29%短線反彈；但微軟-3.98%、特斯拉-4.30%，漲勢只集中在半導體。三、美元未因升息走強（DXY-0.153%）；黃金僅小漲（依外部來源核對，12/09結算+0.12%），實質殖利率2.88%接近一年高點，仍壓抑金價。時效：升息公布時間晚於台股12/09收盤（加權-0.88%、外資賣超357.31億），台股尚未反映，開盤後看櫃買與外資能否跟上。判斷：屬短線反彈，尚非趨勢反轉。</div>
       <div class="exec-sub-label">📊 數據面補充</div>
-      <div class="exec-sub">2026-12-08（二）加權38976.81（+0.23%）、櫃買304.39（+1.42%），在連日弱勢後止穩；但上市外資賣超249.46億，費半-0.65%、台積電ADR-0.93%。VIX 21.83（-6.15%）回落、HYG（高收益債ETF）微升，未確認全面避險，故標中性偏謹慎。今日盤前新聞都在12/08收盤後發布，尚未反映在該日股價。FOMC 12/09（美東）決議在本報告發布時尚未公布，是下一個變數。</div>
+      <div class="exec-sub">2026-12-09（三）加權-0.88%、櫃買-0.74%，外資賣超357.31億，22檔追蹤股僅3檔上漲。當晚Fed升息25bp至4.0%~4.25%，費半收漲3.29%、VIX 20.73（-5.04%）、10年期美債即時4.937%。美股反彈集中在半導體，台股收盤時尚未反映。</div>
     </div>
   </section>
 
@@ -385,12 +386,12 @@
     <div class="card reveal">
       <h2><span class="dot"></span>🔭 後市重點關注</h2>
       <ul class="watch-list">
-        <li>【FOMC聲明】12/09美東公布，看措辭與異議票是否增加</li>
-        <li>【台積電】ADR跌0.93%，看現股開盤能否收斂跌勢</li>
-        <li>【外資動向】上市前日賣超249億，看本交易日是否續賣</li>
-        <li>【櫃買指數】前日+1.42%領先，看量能與個股能否延續</li>
-        <li>【10年期殖利率】約5.0%，看是否續升壓科技估值</li>
-        <li>【黃金與美元】實質利率2.89%高檔，看DXY是否續強</li>
+        <li>【台股開盤】費半+3.29%、ADR+1.12%，看櫃買能否翻紅</li>
+        <li>【外資】昨賣超357.31億，本交易日是否續減碼台積電</li>
+        <li>【聯發科/台達電】昨跌4.50%/3.26%，看是否跟上反彈</li>
+        <li>【10年期美債】即時4.937%，升息後能否續降</li>
+        <li>【USDTWD】收33.049、新盤32.998，看台幣能否回穩</li>
+        <li>【黃金/DXY】金價12/09結算3801.8（+0.12%，依外部來源核對），看實質殖利率與美元是否同步回落</li>
         
       </ul>
     </div>
@@ -408,25 +409,7 @@
   <section>
     <div class="card reveal">
       <h2><span class="dot"></span>📑 法人報告（外資評等/目標價變動）</h2>
-      <div class="event-card" style="border-left-color:var(--down)">
-        <span class="score-badge">4分</span>
-        <span class="badge badge-high">總經</span>
-        <b><a href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D%E8%A6%81%E8%81%9E-11%E6%9C%88cpi%E9%80%A37%E6%9C%88%E7%AA%81%E7%A0%B4%E9%80%9A%E8%86%A8%E8%AD%A6%E6%88%92-%E5%A4%96%E8%B3%87%E9%80%A3%E5%9B%9B%E5%A4%A9%E6%B8%9B%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-211004385.html" target="_blank" rel="noopener">〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電</a></b>
-        <p style="font-size:13px;margin:4px 0">CPI年增2.53%續破警戒線，通膨壓力未解恐壓抑市場評價。</p>
-        <small>方向：利空｜發布：12/09 05:10</small>
-      </div><div class="event-card" style="border-left-color:var(--up)">
-        <span class="score-badge">3分</span>
-        <span class="badge badge-medium">個股</span>
-        <b><a href="https://tw.stock.yahoo.com/news/%E7%8D%B2rbc-%E7%BE%8E%E9%8A%80%E8%AD%89%E5%88%B8%E4%B8%8A%E8%AA%BF%E7%9B%AE%E6%A8%99%E5%83%B9-ibm%E9%80%B1%E4%BA%8C%E8%82%A1%E5%83%B9%E9%A3%866-76-%E9%A0%98%E6%BC%B2%E9%81%93%E7%93%8A-234543045.html" target="_blank" rel="noopener">獲RBC、美銀證券上調目標價，IBM週二股價飆6.76%領漲道瓊</a></b>
-        <p style="font-size:13px;margin:4px 0">知名外資上調道瓊權值股IBM目標價帶動大漲，屬個股利多。</p>
-        <small>方向：利多｜發布：12/09 07:45</small>
-      </div><div class="event-card" style="border-left-color:var(--up)">
-        <span class="score-badge">3分</span>
-        <span class="badge badge-medium">個股</span>
-        <b><a href="https://money.udn.com/money/story/5607/9928043" target="_blank" rel="noopener">大摩看好 PUF-PQC 市場潛力 首選力旺目標價3,330</a></b>
-        <p style="font-size:13px;margin:4px 0">大摩看好量子資安商機，點名力旺等IC設計股並給予高目標價。</p>
-        <small>方向：利多｜發布：12/09 00:33</small>
-      </div>
+      <p style="color:var(--muted);margin:0;font-size:13.5px">近期無重要法人報告</p>
     </div>
   </section>
 
@@ -434,16 +417,16 @@
     <div class="card reveal">
       <h2><span class="dot"></span>📐 各類資產展望</h2>
       <div class="outlook-scroll">
-        <div class="outlook-item"><span class="name">台股</span><span class="dir ">⚪ 中立</span><p>依美股時段費半-0.65%、TSM ADR-0.93%推估，台積電現股開盤可能承壓（這是推估，不是實際開盤價）；外資12/08上市賣超249億，也壓抑權值股。程式規則只看ON RRP下降就判多，但RRP僅4.81億美元，屬岩盤常態、訊號弱，不能直接推到看多。櫃買+1.42%、那指期貨+0.76%、VIX回落6%，也不足以轉空。FOMC決議尚未公布，維持中立。</p></div><div class="outlook-item"><span class="name">美股</span><span class="dir ">⚪ 中立</span><p>費半-0.65%，但微軟+3.99%、甲骨文+2.51%撐住軟體股，VIX回落至21.83。10年期5.01%與FOMC決議未明，多空互抵。</p></div><div class="outlook-item"><span class="name">美元</span><span class="dir up">🟢 看多</span><p>DXY 12/08收盤104.746（+0.101%），30日+2.40%，距一年高點105.04不遠。同日USDJPY收盤160.801（+0.061%），按權重對DXY只貢獻約0.01個百分點；歐元持平（1.0867）。現有匯率無法拆出這次小漲的來源，不宜歸因於單一貨幣。背景是10年期實質殖利率2.89%在近一年高位，利差優勢支撐美元。FOMC若偏鷹，美元強勢較可能延續；若偏軟且殖利率回落，則轉弱。</p></div><div class="outlook-item"><span class="name">原油</span><span class="dir ">⚪ 中立</span><p>WTI 82.32（+0.89%）、布蘭特90.79（+1.0%），價差約8.47美元，油價在高檔。本期資料沒有新增供給事件或新聞可以說明上漲來源，也沒有新盤報價可判斷後續走向。損益兩平通膨率30天降10bp至2.13%，顯示債市隱含通膨預期目前未隨油價上升，但不能排除其他因素的影響。若油價續漲並帶動通膨預期回升，將推升美債殖利率，不利科技估值。方向不明，維持中立。</p></div><div class="outlook-item"><span class="name">黃金</span><span class="dir down">🔴 看空</span><p>黃金期貨（GCG27）12/08結算3797.1美元、+0.32%（依外部來源核對；網頁表格的3780.5、-0.11%有誤），在DXY+0.101%下仍小漲。但10年期實質殖利率2.89%（12/07）接近一年高點2.95%、一個月升26bp，持有不孳息資產的機會成本偏高；VIX回落，也不屬恐慌避險買盤。單日小漲不足以扭轉實質利率與美元的壓力，FOMC前維持看空；若措辭偏軟、實質利率回落，則判斷失效。</p></div>
+        <div class="outlook-item"><span class="name">台股</span><span class="dir up">🟢 看多</span><p>短線開盤偏多：升息後美債殖利率回落，費半+3.29%、TSM ADR+1.12%，有利電子股開盤反彈（12/09收盤尚未反映）。但外資12/09賣超357.31億、聯發科-4.50%；通膨偏高、Fed可能再升息，高利率會持續壓抑外資對電子股的評價。反彈需櫃買翻紅、外資賣超收斂才能確認。</p></div><div class="outlook-item"><span class="name">美股</span><span class="dir ">⚪ 中立</span><p>走勢分化。升息後10年期即時殖利率回落6.7bp、VIX降至20.73，帶動費半+3.29%、美光+11.13%；但微軟-3.98%、特斯拉-4.30%、Meta-1.43%，反彈未擴散到大型科技股。核心PCE年增3.26%、Fed仍可能再升息，長端利率高檔使估值對利率敏感。整體中立，偏多僅限半導體。</p></div><div class="outlook-item"><span class="name">美元</span><span class="dir ">⚪ 中立</span><p>升息本應支撐美元，但DXY收104.58（-0.153%）未漲。原因是會後10年期即時殖利率回落6.7bp至4.937%，美國的相對利差優勢縮小，抵銷了升息的支撐。歐元收1.0874（+0.064%）僅微升，對壓低DXY的作用有限；日圓USDJPY 161.209（+0.301%）仍弱。升息未推升美元值得留意，但單日變動小，方向要看殖利率能否續降。</p></div><div class="outlook-item"><span class="name">原油</span><span class="dir ">⚪ 中立</span><p>沒有新的供給事件。12/09 WTI大致持平、布蘭特小跌（兩者結算價待人工核對，暫不引用數值）。升息加上就業轉弱（非農-6k）壓抑需求預期，是油價上方的壓力；但缺乏供給面消息，無法判斷供給溢價是否改變。10年期損益兩平通膨率2.11%（12/09）位於一年區間低點、30日-11bp，市場通膨預期沒有被油價推升。方向不明。</p></div><div class="outlook-item"><span class="name">黃金</span><span class="dir ">⚪ 中立</span><p>依外部來源核對，COMEX金價（GCG27）12/09結算3801.8（+0.12%），僅小漲。支撐面是DXY-0.153%、10年期即時殖利率-6.7bp；壓力面是10年期實質殖利率2.88%（12/08）接近一年高點2.95%，加上Fed剛升息且可能再升，持有黃金的機會成本偏高。兩股力量相抵，要等實質殖利率與美元同步回落才轉多。</p></div>
       </div>
-      <div class="advice-box">💼 <b>操作建議：</b>台股中立：台積電開盤未收斂跌勢、外資續賣時，先降低權值股曝險、不追價；櫃買個股須量能續增再加碼，單日大漲如鈦昇不追。美股中立：偏好軟體等相對強勢股，若10年期殖利率續升且費半續跌則減碼。美元偏多：已在趨勢內者續抱，FOMC偏軟且10年期殖利率回落則判斷失效。黃金看空：實質利率、美元、聯準會措辭三項未同時轉軟前，不抄底。FOMC前後波動大，分批、不重壓。</div>
+      <div class="advice-box">💼 <b>操作建議：</b>台股：若開盤由費半反彈帶動，且櫃買翻紅、外資賣超收斂，才考慮分批參與電子權值；若只靠台積電撐盤、外資續大賣，不追高。美股：偏多僅限半導體，微軟等大型科技股未跟上前不擴大部位。黃金：中立，等實質殖利率與DXY同步回落再加碼。原油：中立，要看到新的供給事件或需求數據轉向再表態。失效條件：10年期殖利率重新走升、費半反彈全數回吐，或VIX再度明顯上升。</div>
     </div>
   </section>
 
   <section id="risk">
     <div class="card reveal">
       <h2><span class="dot"></span>⚠️ 主要風險因子</h2>
-      <span class="risk-tag risk-高"><b>FOMC 決議與記者會措辭</b>｜上次10–2有兩票主張升息；核心PCE年增+3.26%（10月資料）、11月非農-6k。措辭偏鷹會壓長債與科技股並支撐美元，偏軟則利於黃金。</span><span class="risk-tag risk-高"><b>長端殖利率與實質利率高檔</b>｜10年期5.01%、30年期5.37%（12/07）；實質殖利率2.89%，一個月升26bp。同期Kim-Wright期限溢價30天反降8bp（11/27），損益兩平也降10bp，顯示這波長端上升主要來自實質利率，而非期限溢價或通膨預期。這會壓抑高估值科技股與長債，也提高持有黃金的機會成本。若長債波動急升，基差交易等槓桿部位被迫平倉，可能放大公債賣壓並外溢到股市。</span><span class="risk-tag risk-中"><b>半導體權值股外資賣壓</b>｜上市外資賣超249.46億，投信也賣超50.83億；TSM（台積電ADR）跌0.93%、費半跌0.65%。台積電若續弱會拖累加權，中小型股難以長期獨撐。</span><span class="risk-tag risk-中"><b>信用利差緩步走寬</b>｜高收益債利差3.63%，30天升21bp；1~3年投資級利差0.67%在近一年區間上緣。目前沒有急性信用壓力，但若續擴大，會先衝擊小型與高槓桿股。</span><span class="risk-tag risk-低"><b>估值對利率敏感（背景）</b>｜CAPE隱含ERP為-2.39個百分點（資料為舊快取）。股市對殖利率續升的緩衝很薄，只當背景，不代表時點。</span>
+      <span class="risk-tag risk-高"><b>升息遇上就業轉弱</b>｜11月非農-6k、10月核心PCE年增+3.26%，Fed仍升息25bp，媒體評論認為可能還需再升息。利率維持高檔又同時壓抑成長，會傳導成科技股的估值下修壓力與台股外資賣壓。</span><span class="risk-tag risk-中"><b>長端利率與期限溢價偏高</b>｜10年期5.01%（12/08）、期限溢價0.90%（12/04估計，落後約一週）；ERP -2.39個百分點是用11/23舊CAPE計算（本週未更新）。股票相對債券的緩衝薄，長端利率若回升，台美科技股估值最敏感。</span><span class="risk-tag risk-中"><b>反彈廣度不足</b>｜微軟-3.98%、特斯拉-4.30%，台股聯發科-4.50%、台達電-3.26%；若只靠半導體撐盤，容易反彈後回吐。</span><span class="risk-tag risk-中"><b>信用利差緩步擴大</b>｜高收益債利差3.60%（12/08），30天+18bp，接近一年高點3.77%；1~3年投資級0.67%在一年區間上緣。若利差續擴大，高收益債價格承壓、企業再融資成本上升，會先打擊槓桿較高的中小型股；目前仍是緩步擴大，尚未形成信用危機。</span>
     </div>
   </section>
 
@@ -454,8 +437,8 @@
       <table class="yield-table">
         <thead><tr><th>市場</th><th>外資</th><th>投信</th><th>自營商</th><th>合計</th></tr></thead>
         <tbody>
-          <tr><td>上市（2026-12-08）</td><td><span style="color:var(--stock-down)">-249.46</span></td><td><span style="color:var(--stock-down)">-50.83</span></td><td><span style="color:var(--stock-up)">+18.16</span></td><td><b><span style="color:var(--stock-down)">-282.13</span></b></td></tr>
-          <tr><td>上櫃（2026-12-08）</td><td><span style="color:var(--stock-up)">+16.07</span></td><td><span style="color:var(--stock-up)">+29.97</span></td><td><span style="color:var(--stock-down)">-1.97</span></td><td><b><span style="color:var(--stock-up)">+44.07</span></b></td></tr>
+          <tr><td>上市（2026-12-09）</td><td><span style="color:var(--stock-down)">-357.31</span></td><td><span style="color:var(--stock-up)">+21.49</span></td><td><span style="color:var(--stock-down)">-17.56</span></td><td><b><span style="color:var(--stock-down)">-353.37</span></b></td></tr>
+          <tr><td>上櫃（2026-12-09）</td><td><span style="color:var(--stock-down)">-18.08</span></td><td><span style="color:var(--stock-up)">+22.44</span></td><td><span style="color:var(--stock-down)">-3.07</span></td><td><b><span style="color:var(--stock-up)">+1.29</span></b></td></tr>
           
         </tbody>
       </table>
@@ -464,8 +447,8 @@
       <table class="yield-table">
         <thead><tr><th>市場</th><th>今日餘額</th><th>較前日</th></tr></thead>
         <tbody>
-          <tr><td>上市（2026-12-08）</td><td><b>4,290.95億</b></td><td><span style="color:var(--stock-up)">+14.54億</span></td></tr>
-          <tr><td>上櫃（2026-12-08）</td><td><b>1,891,089張</b></td><td><span style="color:var(--stock-up)">+2,200張</span></td></tr>
+          <tr><td>上市（2026-12-09）</td><td><b>4,292.00億</b></td><td><span style="color:var(--stock-up)">+1.05億</span></td></tr>
+          <tr><td>上櫃（2026-12-09）</td><td><b>1,903,331張</b></td><td><span style="color:var(--stock-up)">+12,243張</span></td></tr>
           
         </tbody>
       </table>
@@ -490,35 +473,35 @@
       <table class="yield-table">
         <thead><tr><th>天期</th><th>殖利率</th><th>較1日前</th><th>較7日前</th></tr></thead>
         <tbody>
-          <tr><td>3個月（3M）</td><td><b>4.37%</b></td><td><span class="up">+0.03%</span></td><td><span class="up">+0.05%</span></td></tr>
-          <tr><td>2年（2Y）</td><td><b>4.79%</b></td><td><span class="up">+0.00%</span></td><td><span class="up">+0.05%</span></td></tr>
-          <tr><td>5年（5Y）</td><td><b>4.84%</b></td><td><span class="down">-0.01%</span></td><td><span class="up">+0.08%</span></td></tr>
-          <tr><td>10年（10Y）</td><td><b>5.01%</b></td><td><span class="up">+0.00%</span></td><td><span class="up">+0.08%</span></td></tr>
-          <tr><td>30年（30Y）</td><td><b>5.37%</b></td><td><span class="up">+0.00%</span></td><td><span class="up">+0.06%</span></td></tr>
+          <tr><td>3個月（3M）</td><td><b>4.37%</b></td><td><span class="up">+0.00%</span></td><td><span class="up">+0.05%</span></td></tr>
+          <tr><td>2年（2Y）</td><td><b>4.83%</b></td><td><span class="up">+0.04%</span></td><td><span class="down">-0.01%</span></td></tr>
+          <tr><td>5年（5Y）</td><td><b>4.85%</b></td><td><span class="up">+0.01%</span></td><td><span class="down">-0.04%</span></td></tr>
+          <tr><td>10年（10Y）</td><td><b>5.01%</b></td><td><span class="up">+0.00%</span></td><td><span class="down">-0.05%</span></td></tr>
+          <tr><td>30年（30Y）</td><td><b>5.38%</b></td><td><span class="up">+0.01%</span></td><td><span class="down">-0.03%</span></td></tr>
           
           <tr class="ffr"><td><b>FFR 目標區間</b></td><td colspan="3"><b>3.75% ~ 4.0%</b></td></tr>
         </tbody>
       </table>
-      <div class="source-note">📅 資料時間：美東時間 2026-12-07 收盤</div>
+      <div class="source-note">📅 資料時間：美東時間 2026-12-08 收盤</div>
 
       <h3>關鍵利差</h3>
       <table class="yield-table">
         <thead><tr><th>利差</th><th>數值</th><th>狀態</th></tr></thead>
         <tbody>
-          <tr><td>10Y－2Y</td><td class="up"><b>+0.22%</b></td><td>🟢 正常</td></tr>
+          <tr><td>10Y－2Y</td><td class="up"><b>+0.18%</b></td><td>🟢 正常</td></tr>
           <tr><td>10Y－3M</td><td class="up"><b>+0.64%</b></td><td>🟢 正常</td></tr>
           
         </tbody>
       </table>
 
-      <div class="curve-box"><b>曲線形狀：</b>正斜率（熊陡）<br>10 年期殖利率 5.01% 高於 2 年期的 4.79%；10Y－2Y：0.22%，10Y－3M：0.64%。近 7 日，10 年與 30 年期分別上升 0.08、0.06 個百分點，均高於 2 年與 3 個月期的 0.05 個百分點，呈溫和熊陡；單日 10 年與 2 年期皆持平，未見熊陡加速。布蘭特與 WTI 走高，油價是值得追蹤的通膨背景，但不足以確認本輪熊陡由油價、財政疑慮或央行信用變化所致。長端高殖利率對長債價格及高估值股票較不利。</div>
-      <div class="ffr-box"><b>FFR 判讀：</b>FFR 目標區間為 3.75%～4.0%，市場方向偏向不降息。10 年期 5.01%、30 年期 5.37% 均達門檻；財政發債供給、長債邊際買盤及企業發債競爭，可能推高期限溢價，但僅憑殖利率無法確認成因。長債的避險效果可能打折，防守配置可降低或避開長天期公債，保留收益較可預期的短天期國庫券（T-Bills）。</div>
+      <div class="curve-box"><b>曲線形狀：</b>正斜率<br>10 年期殖利率 5.01% 高於 2 年期的 4.83%，10Y－2Y 為 0.18%，10Y－3M 為 0.64%，曲線維持正斜率。單日 10 年期持平、2 年期上升 4 個基點；近 7 日 10 年期下降 5 個基點、2 年期下降 1 個基點。兩個觀察窗口的 10Y－2Y 均收窄，不符合熊陡或牛陡。FFR 目標區間為 3.75%～4.0%，長端殖利率仍高；曲線為正並不等於長債的利率風險已下降。</div>
+      <div class="ffr-box"><b>FFR 判讀：</b>FFR 為 3.75%～4.0%，2Y 高於 FFR 上限 0.83%，市場方向偏向不降息。10Y 為 5.01%、30Y 為 5.38%，均達門檻；財政赤字推升發債供給，若外國官方需求減弱、企業發債競逐買盤，期限溢價可能維持高檔，削弱長債避險效果。債券配置宜降低或避開長天期公債，優先保留持有至到期報酬較可預期的短天期國庫券（T-Bills）。</div>
 
       <h3>重要總經數據</h3>
       <table class="yield-table">
         <thead><tr><th>指標</th><th>最新值</th><th>變化</th><th>下次公布</th></tr></thead>
         <tbody>
-          <tr><td>CPI</td><td><b>337.476</b>（2026-10-01）</td><td>—</td><td>2026-12-10</td></tr>
+          <tr><td>CPI</td><td><b>337.476</b>（2026-10-01）</td><td>—</td><td>N/A</td></tr>
           <tr><td>核心CPI</td><td><b>339.9</b>（2026-10-01）</td><td>—</td><td>2026-12-10</td></tr>
           <tr><td>PCE</td><td><b>132.703</b>（2026-10-01）</td><td>年增 +3.84%（前值 +3.67%）</td><td>2026-12-23</td></tr>
           <tr><td>核心PCE</td><td><b>131.312</b>（2026-10-01）</td><td>年增 +3.26%（前值 +3.14%）</td><td>2026-12-23</td></tr>
@@ -532,12 +515,12 @@
       <table class="yield-table">
         <thead><tr><th>指標</th><th>最新值</th><th>較7日前</th><th>較30日前</th><th>近一年區間</th></tr></thead>
         <tbody>
-          <tr><td>10年實質殖利率</td><td><b>2.89%</b><br><small>2026-12-07</small></td><td>+11bp</td><td>+26bp</td><td>1.72%～2.95%</td></tr>
-<tr><td>10年損益兩平通膨</td><td><b>2.13%</b><br><small>2026-12-08</small></td><td>-5bp</td><td>-10bp</td><td>2.11%～2.50%</td></tr>
-<tr><td>10年期限溢價</td><td><b>0.87%</b><br><small>2026-11-27</small></td><td>-2bp</td><td>-8bp</td><td>0.45%～1.10%</td></tr>
-<tr><td>投資級債利差</td><td><b>0.96%</b><br><small>2026-12-07</small></td><td>+0bp</td><td>+3bp</td><td>0.73%～0.99%</td></tr>
-<tr><td>投資級1-3年利差</td><td><b>0.67%</b><br><small>2026-12-07</small></td><td>+0bp</td><td>+4bp</td><td>0.44%～0.67%</td></tr>
-<tr><td>高收益債利差</td><td><b>3.63%</b><br><small>2026-12-07</small></td><td>+3bp</td><td>+21bp</td><td>2.60%～3.77%</td></tr>
+          <tr><td>10年實質殖利率</td><td><b>2.88%</b><br><small>2026-12-08</small></td><td>+0bp</td><td>+25bp</td><td>1.72%～2.95%</td></tr>
+<tr><td>10年損益兩平通膨</td><td><b>2.11%</b><br><small>2026-12-09</small></td><td>-5bp</td><td>-11bp</td><td>2.11%～2.50%</td></tr>
+<tr><td>10年期限溢價</td><td><b>0.90%</b><br><small>2026-12-04</small></td><td>+3bp</td><td>+1bp</td><td>0.46%～1.10%</td></tr>
+<tr><td>投資級債利差</td><td><b>0.95%</b><br><small>2026-12-08</small></td><td>+0bp</td><td>+2bp</td><td>0.73%～0.99%</td></tr>
+<tr><td>投資級1-3年利差</td><td><b>0.67%</b><br><small>2026-12-08</small></td><td>+0bp</td><td>+4bp</td><td>0.44%～0.67%</td></tr>
+<tr><td>高收益債利差</td><td><b>3.60%</b><br><small>2026-12-08</small></td><td>+9bp</td><td>+18bp</td><td>2.60%～3.77%</td></tr>
 <tr><td>銀行準備金</td><td><b>2.90 兆美元</b><br><small>2026-12-02</small></td><td>-582 億美元</td><td>+117 億美元</td><td>2.86 兆美元～3.14 兆美元</td></tr>
 
         </tbody>
@@ -550,13 +533,13 @@
     <div class="card reveal">
       <h2><span class="dot"></span>💱 匯率</h2>
       <div class="fx-row">
-        <div class="fx-chip"><b>台幣/美元 (USDTWD)</b>32.96（0.0%）</div>
-        <div class="fx-chip"><b>日圓/美元 (USDJPY)</b>160.801（0.061%）</div>
-        <div class="fx-chip"><b>美元指數 (DXY)</b>104.746（0.101%）</div>
-        <div class="fx-chip"><b>歐元/美元 (EURUSD)</b>1.0867（0.0%）</div>
+        <div class="fx-chip"><b>台幣/美元 (USDTWD)</b>33.049（0.276%）</div>
+        <div class="fx-chip"><b>日圓/美元 (USDJPY)</b>161.209（0.301%）</div>
+        <div class="fx-chip"><b>美元指數 (DXY)</b>104.58（-0.153%）</div>
+        <div class="fx-chip"><b>歐元/美元 (EURUSD)</b>1.0874（0.064%）</div>
         
       </div>
-      <div class="source-note">🕒 上一美股交易日（2026-12-08）收盤；擷取時間：2026-12-09 08:10（台灣時間）</div>
+      <div class="source-note">🕒 上一美股交易日（2026-12-09）收盤；擷取時間：2026-12-10 08:10（台灣時間）</div>
     </div>
   </section>
 
@@ -564,9 +547,17 @@
     <div class="card reveal">
       <h2><span class="dot"></span>🌐 今日高分新聞（≥4分）</h2>
       <div class="news-item">
-        <span class="news-score">4分</span><span class="news-cat">[法人報告]</span><span class="news-time">12/09 05:10</span>
-        <a href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D%E8%A6%81%E8%81%9E-11%E6%9C%88cpi%E9%80%A37%E6%9C%88%E7%AA%81%E7%A0%B4%E9%80%9A%E8%86%A8%E8%AD%A6%E6%88%92-%E5%A4%96%E8%B3%87%E9%80%A3%E5%9B%9B%E5%A4%A9%E6%B8%9B%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-211004385.html" target="_blank" rel="noopener">〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電</a>
-        <p>CPI年增2.53%續破警戒線，通膨壓力未解恐壓抑市場評價。</p>
+        <span class="news-score">5分</span><span class="news-cat">[FED動態]</span><span class="news-time">12/10 03:00</span>
+        <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Federal Reserve issues FOMC statement</a>
+        <p>為利率決策核心聲明，但未提供具體內容故走向未明</p>
+      </div><div class="news-item">
+        <span class="news-score">4分</span><span class="news-cat">[FED動態]</span><span class="news-time">12/10 06:27</span>
+        <a href="https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories" target="_blank" rel="noopener">The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.</a>
+        <p>聯準會釋出鷹派訊號，預告將持續多次升息以壓制通膨。</p>
+      </div><div class="news-item">
+        <span class="news-score">4分</span><span class="news-cat">[FED動態]</span><span class="news-time">12/10 03:00</span>
+        <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm" target="_blank" rel="noopener">Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting</a>
+        <p>發布經濟預測將指引未來利率路徑，具體影響取決於預測數據偏向。</p>
       </div>
     </div>
   </section>
@@ -575,42 +566,42 @@
     <div class="card reveal">
       <div class="rrp-title">
         💧 ON RRP + 流動性監控
-        <span class="pill" style="background:var(--warn)">🟠 警示</span>
+        <span class="pill" style="background:var(--warn)">🟡 觀察</span>
         <span class="pill" style="background:#7c3aed">🪨 岩盤模式</span>
       </div>
 
       <div class="gemini-banner">
         <div class="row">
           <span class="tag">🤖 Gemini 綜合研判</span>
-          <span class="stance" style="background:#6b7280">➡️ 中性</span>
+          <span class="stance" style="background:#16a34a">🟢 Risk-On</span>
         </div>
-        <div class="body">轉向下降｜ON RRP 餘額由升轉降，可能反映部分交易對手尋求更高收益，也可能只是短期調度，無法確認配置去向。VIX 回落與費半下跌方向分歧，SOFR-IORB 與 EFFR-IORB 均持平，未提供額外確認。按決策樹，餘額下降搭配費半走弱，市場情緒仍歸為 risk-off。</div>
-        <div class="footnote">📌 輕微方向性，需搭配 VIX / 費半確認</div>
+        <div class="body">連續下降｜ON RRP 連續下降，偏向部分原停放在 Fed 逆回購工具的資金可能尋求其他收益，也可能只是例行調度。VIX 下跌 5.04%、費半上漲 3.29%，未觸發流動性排擠條件；SOFR-IORB 與 EFFR-IORB 均為負，隔夜融資定價正常。交叉訊號偏多，但不能確認資金最終配置。</div>
+        <div class="footnote">📌 ON RRP 連續2日下降，偏向資金流出 Fed 尋求收益（去向需搭配股市與 VIX 確認）</div>
       </div>
 
       <div class="metric-grid">
-        <div class="metric-card"><div class="lbl">RRP（12/08）</div><div class="val down">$0.481B</div><div class="sub">2026-12-08</div></div><div class="metric-card"><div class="lbl">RRP（12/07）</div><div class="val">$0.686B</div><div class="sub">2026-12-07</div></div><div class="metric-card"><div class="lbl">1日變化</div><div class="val down">-29.9%</div><div class="sub">轉向下降</div></div><div class="metric-card"><div class="lbl">SOFR（12/07）</div><div class="val">3.91%</div><div class="sub">2026-12-07</div></div><div class="metric-card"><div class="lbl">IORB（12/09）</div><div class="val">3.9%</div><div class="sub">Fed設定生效日，非市場觀察日</div></div><div class="metric-card"><div class="lbl">SOFR－IORB</div><div class="val up">1.0bp</div><div class="sub">距SRF天花板 9.0bp</div></div>
+        <div class="metric-card"><div class="lbl">RRP（12/09）</div><div class="val down">$0.281B</div><div class="sub">2026-12-09</div></div><div class="metric-card"><div class="lbl">RRP（12/08）</div><div class="val">$0.481B</div><div class="sub">2026-12-08</div></div><div class="metric-card"><div class="lbl">1日變化</div><div class="val down">-41.6%</div><div class="sub">連續下降</div></div><div class="metric-card"><div class="lbl">SOFR（12/08）</div><div class="val">3.91%</div><div class="sub">2026-12-08</div></div><div class="metric-card"><div class="lbl">IORB（12/10）</div><div class="val">4.15%</div><div class="sub">Fed設定生效日，非市場觀察日</div></div><div class="metric-card"><div class="lbl">SOFR－IORB</div><div class="val up">-24.0bp</div><div class="sub">距SRF天花板 9.0bp</div></div>
       </div>
 
       <div class="dim-grid">
-        <div class="dim-card ok"><div class="lbl">D1 廣義融資</div><div class="val up">1.0bp</div><div style="font-size:11px">🟢 正常</div><div style="font-size:10px;color:var(--muted)">前值變化 →+0.0bp</div></div><div class="dim-card watch"><div class="lbl">D2 銀行準備金</div><div class="val ">-1.0bp</div><div style="font-size:11px">🟠 警示</div><div style="font-size:10px;color:var(--muted)">前值變化 →+0.0bp</div></div><div class="dim-card ok"><div class="lbl">D3 RRP緩衝</div><div class="val up">$0.481B</div><div style="font-size:11px">🟢 正常</div></div><div class="dim-card watch"><div class="lbl">D4 SRF距離</div><div class="val ">9.0bp</div><div style="font-size:11px">🟠 警示</div></div>
+        <div class="dim-card ok"><div class="lbl">D1 廣義融資</div><div class="val up">-24.0bp</div><div style="font-size:11px">🟢 正常</div><div style="font-size:10px;color:var(--muted)">前值變化 ↓-25.0bp</div></div><div class="dim-card ok"><div class="lbl">D2 銀行準備金</div><div class="val up">-26.0bp</div><div style="font-size:11px">🟢 正常</div><div style="font-size:10px;color:var(--muted)">前值變化 ↓-25.0bp</div></div><div class="dim-card ok"><div class="lbl">D3 RRP緩衝</div><div class="val up">$0.281B</div><div style="font-size:11px">🟡 觀察</div></div><div class="dim-card ok"><div class="lbl">D4 SRF距離</div><div class="val up">9.0bp</div><div style="font-size:11px">🟢 正常</div></div>
       </div>
 
       <div class="signal-list">
-        <div>✅ [D1廣義融資] SOFR-IORB +1.0bp，正常（較前值+0.0bp →）</div><div>🟠 [D2銀行準備金] EFFR-IORB -1.0bp，利差趨近零，銀行不願再低於 IORB 放款（較前值+0.0bp →）</div><div>🟢 [D3RRP緩衝] ON RRP $0.481B (岩盤常態)，低水位屬後QE正常現象</div><div>🟠 [D4SRF距離] SOFR（SOFR-IORB +1.0bp） 已高於 IORB，距 SRF(4.0%) 9.0bp，接近警戒區</div>
+        <div>✅ [D1廣義融資] SOFR-IORB -24.0bp，正常（較前值-25.0bp ↓）</div><div>✅ [D2銀行準備金] EFFR-IORB -26.0bp，準備金充裕（正常 < -5bp）（較前值-25.0bp ↓）</div><div>🟡 [D3RRP緩衝] ON RRP $0.281B (岩盤常態)，低水位屬後QE正常現象，2日累降 -59.0%，趨勢值得關注</div><div>✅ [D4SRF距離] SOFR(3.91%) 未高於 IORB（SOFR-IORB -24.0bp），距 SRF(4.0%) 9.0bp 屬走廊結構寬度，無動態壓力  [SRF = FFR upper (4.0%) + 0bp]</div>
       </div>
       <div class="source-note">📅 📅 資料來源：SOFR=NY Fed API（一手） ／ EFFR=NY Fed API（一手） ／ SRF=derived_from_FFR_upper ／ RRP=NY Fed API（一手）</div>
 
       <div class="pe-grid">
-        <div class="pe-card forecast"><b>🔮 預測</b>2026-12-07的6.86億美元下降至2026-12-08的4.81億美元，低水位下僅弱偏向尋求收益，也可能是例行調度。VIX 跌 6.15%，但費半跌 0.65%，且兩項隔夜利差持平，未形成一致的風險偏好回升訊號。</div>
-        <div class="pe-card eval"><b>📊 評估</b>四維度綜合列為警示，來自 D2 利差接近零與 D4 的 SRF 距離判讀，並非 D1 廣義融資轉差。SOFR-IORB 為 +1.0 bp、EFFR-IORB 為 -1.0 bp，兩者皆持平。ON RRP 餘額為 4.81億美元，屬岩盤常態，單日變化訊號弱。餘額下降但費半下跌，符合可能的流動性排擠組合；VIX 回落、HYG 微升則未確認廣泛避險。此組合僅顯示 ON RRP 下降未伴隨半導體走強，不能判定款項去向。</div>
+        <div class="pe-card forecast"><b>🔮 預測</b>2026-12-08的4.81億美元下降至2026-12-09的2.81億美元。方向偏向資金可能尋求其他收益，但岩盤水位下單日訊號很弱，也可能只是資金調度。VIX 下跌、費半上漲、兩項隔夜利差為負，支持偏多解讀，但不證明資金去向。</div>
+        <div class="pe-card eval"><b>📊 評估</b>SOFR-IORB 為 -24.0 個基點、EFFR-IORB 為 -26.0 個基點，兩項隔夜融資指標均正常；SOFR 也低於按 FFR 上限推算的 SRF 參考利率 9.0 個基點。ON RRP 餘額為 2.81 億美元，屬岩盤常態，低基期使百分比降幅看起來特別大。隔夜融資判定為正常，四維度綜合仍列觀察，差別來自 ON RRP 趨勢。VIX 回落及費半走強支持風險偏好回升，但不能據此確認資金去向。</div>
       </div>
 
       <div class="lowwater-box">
         <div class="ttl">🧭 ON RRP 低水位信號分析</div>
         <div class="lowwater-row"><span class="k">模式</span><span><b>岩盤模式</b>（水位決定靈敏度）</span></div>
-        <div class="lowwater-row"><span class="k">方向</span><span><b>轉向下降</b>　今日 vs 前兩日絕對變化</span></div>
-        <div class="lowwater-row"><span class="k">信號</span><span class="lowwater-sig">🟡 弱信號｜輕微方向性，需搭配 VIX / 費半確認</span></div>
+        <div class="lowwater-row"><span class="k">方向</span><span><b>連續下降</b>　今日 vs 前兩日絕對變化</span></div>
+        <div class="lowwater-row"><span class="k">信號</span><span class="lowwater-sig">🟢 強 risk-on（連續）｜ON RRP 連續2日下降，偏向資金流出 Fed 尋求收益（去向需搭配股市與 VIX 確認）</span></div>
         <div class="lowwater-note">※ 系統判斷 = 純數字邏輯；Gemini解讀 = 交叉比對VIX+費半後的綜合判斷<br>※ 後QE時代 ON RRP 長期低位屬正常；真正警訊為 SOFR-IORB 利差 &gt; 15bp</div>
       </div>
     </div>
@@ -618,7 +609,7 @@
 
 </div>
 
-<footer class="note">Generated by Multi-Agent System｜Stock Agent + News Agent + Master Agent（Gemini）｜2026-12-09 08:10:00</footer>
+<footer class="note">Generated by Multi-Agent System｜Stock Agent + News Agent + Master Agent（Gemini）｜2026-12-10 08:10:00</footer>
 
 <button class="scrolltop" id="scrollTopBtn" aria-label="回到頂部">↑</button>
 
@@ -650,7 +641,7 @@
   });
 
   // ---- relative time ----
-  const genDate = new Date('2026-12-09T08:10:00');
+  const genDate = new Date('2026-12-10T08:10:00');
   function updateRelative() {
     const diffMin = Math.max(0, Math.round((Date.now() - genDate.getTime()) / 60000));
     let txt;
@@ -693,7 +684,7 @@
   scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
   // ---- 異常個股 ----
-  const abnormal = [{"code": "TSM", "name": "台積電ADR", "pct": -0.93, "level": "medium", "reason": "ADR 跌幅比台積電現股的 0.47% 多 0.46 個百分點，且費半下跌 0.65%，顯示美股時段半導體相對偏弱。台積電次日開盤可能承壓，但不代表必然補跌。"}, {"code": "3037.TW", "name": "欣興", "pct": -4.65, "level": "high", "reason": "欣興逆加權指數上漲 0.23% 而下跌 4.65%，台光電也跌 1.12%，顯示部分電子材料與載板股未跟上大盤。缺乏成交量與個股消息，無法確認賣壓來源。"}, {"code": "8027.TWO", "name": "鈦昇", "pct": 6.36, "level": "high", "reason": "鈦昇大漲 6.36%，明顯領先櫃買指數的 1.42%，但同為上櫃股的廣閎科下跌 4.52%。櫃買走強不代表個股普漲，追價前宜確認量能能否延續。"}, {"code": "00642U.TW", "name": "元大S&P石油ETF", "pct": -3.59, "level": "medium", "reason": "石油 ETF 下跌 3.59%，與布蘭特上漲 1.00%、WTI 上漲 0.89% 反向。應先對齊交易時段、追蹤合約與淨值，才能判斷乖離來源。"}];
+  const abnormal = [{"code": "MU", "name": "美光", "pct": 11.13, "level": "high", "reason": "漲幅明顯超過費半的 3.29%，在半導體反彈中領漲。輝達與德州儀器同步走高，顯示漲勢並非單一個股現象，但所附資料不足以確認美光大漲的直接催化因素。"}, {"code": "TSM", "name": "台積電ADR", "pct": 1.12, "level": "medium", "reason": "ADR 上漲 1.12%，台積電現股下跌 0.47%，報酬率相差 1.59 個百分點。費半同步走強，為台積電次一交易日開盤提供偏多線索，但仍需現股跟進確認。"}, {"code": "2454.TW", "name": "聯發科", "pct": -4.5, "level": "high", "reason": "跌幅明顯大於加權指數的 0.88% 與台積電現股的 0.47%，顯示台股電子權值表現分化。即使美國半導體股轉強，也不宜預設聯發科將與台積電同步反彈。"}, {"code": "MSFT", "name": "微軟", "pct": -3.98, "level": "high", "reason": "微軟明顯下跌，與那斯達克100期貨上漲 0.73%、費半上漲 3.29% 形成對比。風險偏好回升較集中於半導體，尚未擴散至多數大型科技股。"}];
   document.getElementById('abnormalList').innerHTML = abnormal.map(s => `
     <div class="abn-card">
       <div class="top">
@@ -706,7 +697,7 @@
     </div>`).join('');
 
   // ---- 全部個股 ----
-  const stocks = [{"mkt": "台股上市", "code": "2330.TW", "name": "台積電", "price": 2130.0, "pct": -0.47, "hi": 2150.0, "lo": 2105.0, "hi52": 2590.0}, {"mkt": "台股上市", "code": "8162.TW", "name": "微矽電子", "price": 42.2, "pct": 0.48, "hi": 44.45, "lo": 39.9, "hi52": 89.9}, {"mkt": "台股上市", "code": "00642U.TW", "name": "元大S&P石油ETF", "price": 29.03, "pct": -3.59, "hi": 29.05, "lo": 28.88, "hi52": 36.81}, {"mkt": "台股上市", "code": "2449.TW", "name": "京元電子", "price": 176.5, "pct": -2.49, "hi": 179.5, "lo": 169.5, "hi52": 350.0}, {"mkt": "台股上市", "code": "6139.TW", "name": "亞翔", "price": 579.0, "pct": 3.76, "hi": 586.0, "lo": 546.0, "hi52": 987.0}, {"mkt": "台股上市", "code": "2454.TW", "name": "聯發科", "price": 3775.0, "pct": 1.34, "hi": 3865.0, "lo": 3660.0, "hi52": 5480.0}, {"mkt": "台股上市", "code": "2308.TW", "name": "台達電", "price": 1075.0, "pct": -0.46, "hi": 1080.0, "lo": 1030.0, "hi52": 2585.0}, {"mkt": "台股上市", "code": "2317.TW", "name": "鴻海", "price": 217.0, "pct": 1.4, "hi": 218.0, "lo": 211.0, "hi52": 314.0}, {"mkt": "台股上市", "code": "2303.TW", "name": "聯電", "price": 88.9, "pct": 2.07, "hi": 89.2, "lo": 85.5, "hi52": 185.5}, {"mkt": "台股上市", "code": "2383.TW", "name": "台光電", "price": 3980.0, "pct": -1.12, "hi": 4145.0, "lo": 3825.0, "hi52": 6470.0}, {"mkt": "台股上市", "code": "3037.TW", "name": "欣興", "price": 677.0, "pct": -4.65, "hi": 695.0, "lo": 648.0, "hi52": 1420.0}, {"mkt": "台股上市", "code": "2881.TW", "name": "富邦金", "price": 125.5, "pct": 0.0, "hi": 127.0, "lo": 124.5, "hi52": 164.5}, {"mkt": "台股上市", "code": "2327.TW", "name": "國巨", "price": 358.0, "pct": -0.69, "hi": 373.0, "lo": 350.5, "hi52": 1220.0}, {"mkt": "台股上市", "code": "2412.TW", "name": "中華電信", "price": 164.5, "pct": -0.9, "hi": 168.0, "lo": 164.5, "hi52": 171.0}, {"mkt": "台股上市", "code": "2891.TW", "name": "中信金", "price": 61.7, "pct": 0.33, "hi": 62.0, "lo": 60.8, "hi52": 80.6}, {"mkt": "台股上市", "code": "2882.TW", "name": "國泰金", "price": 95.3, "pct": 1.49, "hi": 96.0, "lo": 92.9, "hi52": 118.0}, {"mkt": "台股上市", "code": "1301.TW", "name": "台塑", "price": 60.5, "pct": 1.17, "hi": 61.8, "lo": 59.2, "hi52": 89.4}, {"mkt": "台股上市", "code": "2002.TW", "name": "中鋼", "price": 17.5, "pct": 1.45, "hi": 17.55, "lo": 17.25, "hi52": 21.6}, {"mkt": "台股上櫃", "code": "8027.TWO", "name": "鈦昇", "price": 117.0, "pct": 6.36, "hi": 120.0, "lo": 105.0, "hi52": 297.0}, {"mkt": "台股上櫃", "code": "6693.TWO", "name": "廣閎科", "price": 95.0, "pct": -4.52, "hi": 98.2, "lo": 93.5, "hi52": 280.0}, {"mkt": "台股上櫃", "code": "5425.TWO", "name": "台半", "price": 67.0, "pct": 1.82, "hi": 67.6, "lo": 63.7, "hi52": 144.0}, {"mkt": "台股上櫃", "code": "3675.TWO", "name": "德微", "price": 199.0, "pct": 3.38, "hi": 201.0, "lo": 187.0, "hi52": 459.0}, {"mkt": "台灣大盤", "code": "^TWII", "name": "加權指數", "price": 38976.81, "pct": 0.23, "hi": 39253.95, "lo": 38243.98, "hi52": null}, {"mkt": "台灣大盤", "code": "^TWOII", "name": "櫃買指數", "price": 304.39, "pct": 1.42, "hi": 305.99, "lo": 291.67, "hi52": null}, {"mkt": "美股/指數", "code": "TSM", "name": "台積電ADR", "price": 337.64, "pct": -0.93, "hi": 347.65, "lo": 337.42, "hi52": 487.47}, {"mkt": "美股/指數", "code": "NQ=F", "name": "那斯達克100期貨", "price": 26691.75, "pct": 0.76, "hi": 26821.5, "lo": 26411.75, "hi52": 31616.5}, {"mkt": "美股/指數", "code": "BZ=F", "name": "布蘭特原油期貨", "price": 90.79, "pct": 1.0, "hi": 90.93, "lo": 89.16, "hi52": 126.1}, {"mkt": "美股/指數", "code": "CL=F", "name": "WTI原油期貨", "price": 82.32, "pct": 0.89, "hi": 82.65, "lo": 80.8, "hi52": 119.48}, {"mkt": "美股/指數", "code": "GC=F", "name": "黃金期貨", "price": 3780.5, "pct": -0.11, "hi": 3826.3, "lo": 3780.2, "hi52": 5586.2}, {"mkt": "美股/指數", "code": "NVDA", "name": "輝達", "price": 129.86, "pct": -0.77, "hi": 132.93, "lo": 128.75, "hi52": 243.37}, {"mkt": "美股/指數", "code": "MU", "name": "美光", "price": 665.15, "pct": -1.91, "hi": 688.56, "lo": 658.35, "hi52": 1255.0}, {"mkt": "美股/指數", "code": "ORCL", "name": "甲骨文", "price": 97.18, "pct": 2.51, "hi": 97.98, "lo": 93.93, "hi52": 250.25}, {"mkt": "美股/指數", "code": "GOOGL", "name": "Alphabet", "price": 284.55, "pct": -1.11, "hi": 290.39, "lo": 283.87, "hi52": 408.61}, {"mkt": "美股/指數", "code": "TXN", "name": "德州儀器", "price": 276.17, "pct": 0.68, "hi": 279.71, "lo": 274.895, "hi52": 334.03}, {"mkt": "美股/指數", "code": "^SOX", "name": "費半", "price": 8933.823, "pct": -0.65, "hi": 9121.319, "lo": 8851.348, "hi52": 14655.29}, {"mkt": "美股/指數", "code": "^VIX", "name": "VIX恐慌指數", "price": 21.83, "pct": -6.15, "hi": 23.66, "lo": 21.4, "hi52": 40.03}, {"mkt": "美股/指數", "code": "HYG", "name": "高收益債ETF", "price": 76.21, "pct": 0.07, "hi": 76.26, "lo": 76.125, "hi52": 81.24}, {"mkt": "美股/指數", "code": "AMZN", "name": "亞馬遜", "price": 259.43, "pct": 1.63, "hi": 261.56, "lo": 255.66, "hi52": 287.2}, {"mkt": "美股/指數", "code": "MSFT", "name": "微軟", "price": 476.88, "pct": 3.99, "hi": 477.83, "lo": 460.69, "hi52": 559.15}, {"mkt": "美股/指數", "code": "AAPL", "name": "蘋果", "price": 354.05, "pct": 1.31, "hi": 354.7, "lo": 348.16, "hi52": 360.83}, {"mkt": "美股/指數", "code": "META", "name": "Meta", "price": 660.62, "pct": 1.54, "hi": 669.3, "lo": 655.2, "hi52": 779.82}, {"mkt": "美股/指數", "code": "TSLA", "name": "特斯拉", "price": 364.7, "pct": -0.93, "hi": 366.53, "lo": 351.944, "hi52": 498.83}];
+  const stocks = [{"mkt": "台股上市", "code": "2330.TW", "name": "台積電", "price": 2120.0, "pct": -0.47, "hi": 2135.0, "lo": 2100.0, "hi52": 2590.0}, {"mkt": "台股上市", "code": "8162.TW", "name": "微矽電子", "price": 40.95, "pct": -2.96, "hi": 43.0, "lo": 40.05, "hi52": 89.9}, {"mkt": "台股上市", "code": "00642U.TW", "name": "元大S&P石油ETF", "price": 29.43, "pct": 1.38, "hi": 29.48, "lo": 29.28, "hi52": 36.81}, {"mkt": "台股上市", "code": "2449.TW", "name": "京元電子", "price": 176.5, "pct": 0.0, "hi": 181.5, "lo": 172.0, "hi52": 350.0}, {"mkt": "台股上市", "code": "6139.TW", "name": "亞翔", "price": 574.0, "pct": -0.86, "hi": 586.0, "lo": 566.0, "hi52": 987.0}, {"mkt": "台股上市", "code": "2454.TW", "name": "聯發科", "price": 3605.0, "pct": -4.5, "hi": 3790.0, "lo": 3605.0, "hi52": 5480.0}, {"mkt": "台股上市", "code": "2308.TW", "name": "台達電", "price": 1040.0, "pct": -3.26, "hi": 1080.0, "lo": 1025.0, "hi52": 2585.0}, {"mkt": "台股上市", "code": "2317.TW", "name": "鴻海", "price": 215.5, "pct": -0.69, "hi": 218.5, "lo": 213.0, "hi52": 314.0}, {"mkt": "台股上市", "code": "2303.TW", "name": "聯電", "price": 86.5, "pct": -2.7, "hi": 88.4, "lo": 86.0, "hi52": 185.5}, {"mkt": "台股上市", "code": "2383.TW", "name": "台光電", "price": 3915.0, "pct": -1.63, "hi": 4040.0, "lo": 3830.0, "hi52": 6470.0}, {"mkt": "台股上市", "code": "3037.TW", "name": "欣興", "price": 670.0, "pct": -1.03, "hi": 708.0, "lo": 652.0, "hi52": 1420.0}, {"mkt": "台股上市", "code": "2881.TW", "name": "富邦金", "price": 123.0, "pct": -1.99, "hi": 124.5, "lo": 121.0, "hi52": 164.5}, {"mkt": "台股上市", "code": "2327.TW", "name": "國巨", "price": 356.0, "pct": -0.56, "hi": 368.0, "lo": 351.0, "hi52": 1220.0}, {"mkt": "台股上市", "code": "2412.TW", "name": "中華電信", "price": 167.0, "pct": 1.52, "hi": 168.0, "lo": 164.0, "hi52": 171.0}, {"mkt": "台股上市", "code": "2891.TW", "name": "中信金", "price": 60.4, "pct": -2.11, "hi": 61.7, "lo": 60.3, "hi52": 80.6}, {"mkt": "台股上市", "code": "2882.TW", "name": "國泰金", "price": 93.6, "pct": -1.78, "hi": 94.1, "lo": 91.8, "hi52": 118.0}, {"mkt": "台股上市", "code": "1301.TW", "name": "台塑", "price": 59.3, "pct": -1.98, "hi": 61.0, "lo": 58.5, "hi52": 89.4}, {"mkt": "台股上市", "code": "2002.TW", "name": "中鋼", "price": 17.55, "pct": 0.29, "hi": 17.7, "lo": 17.35, "hi52": 21.6}, {"mkt": "台股上櫃", "code": "8027.TWO", "name": "鈦昇", "price": 115.0, "pct": -1.71, "hi": 121.0, "lo": 114.5, "hi52": 297.0}, {"mkt": "台股上櫃", "code": "6693.TWO", "name": "廣閎科", "price": 91.8, "pct": -3.37, "hi": 95.1, "lo": 89.6, "hi52": 280.0}, {"mkt": "台股上櫃", "code": "5425.TWO", "name": "台半", "price": 66.4, "pct": -0.9, "hi": 68.1, "lo": 65.9, "hi52": 144.0}, {"mkt": "台股上櫃", "code": "3675.TWO", "name": "德微", "price": 197.0, "pct": -1.01, "hi": 203.0, "lo": 194.0, "hi52": 459.0}, {"mkt": "台灣大盤", "code": "^TWII", "name": "加權指數", "price": 38633.29, "pct": -0.88, "hi": 38967.33, "lo": 38323.2, "hi52": null}, {"mkt": "台灣大盤", "code": "^TWOII", "name": "櫃買指數", "price": 302.13, "pct": -0.74, "hi": 307.0, "lo": 298.57, "hi52": null}, {"mkt": "美股/指數", "code": "TSM", "name": "台積電ADR", "price": 341.43, "pct": 1.12, "hi": 342.295, "lo": 332.3, "hi52": 487.47}, {"mkt": "美股/指數", "code": "NQ=F", "name": "那斯達克100期貨", "price": 26908.0, "pct": 0.73, "hi": 27000.0, "lo": 26370.5, "hi52": 31616.5}, {"mkt": "美股/指數", "code": "BZ=F", "name": "布蘭特原油期貨", "price": 90.06, "pct": -0.76, "hi": 91.41, "lo": 89.23, "hi52": 126.1}, {"mkt": "美股/指數", "code": "CL=F", "name": "WTI原油期貨", "price": 82.31, "pct": 0.02, "hi": 83.34, "lo": 81.56, "hi52": 119.48}, {"mkt": "美股/指數", "code": "GC=F", "name": "黃金期貨", "price": 3860.7, "pct": 1.67, "hi": 3881.2, "lo": 3740.0, "hi52": 5586.2}, {"mkt": "美股/指數", "code": "NVDA", "name": "輝達", "price": 132.82, "pct": 2.28, "hi": 134.39, "lo": 128.76, "hi52": 243.37}, {"mkt": "美股/指數", "code": "MU", "name": "美光", "price": 739.08, "pct": 11.13, "hi": 739.76, "lo": 664.01, "hi52": 1255.0}, {"mkt": "美股/指數", "code": "ORCL", "name": "甲骨文", "price": 99.35, "pct": 2.23, "hi": 100.73, "lo": 97.13, "hi52": 250.25}, {"mkt": "美股/指數", "code": "GOOGL", "name": "Alphabet", "price": 282.54, "pct": -0.71, "hi": 285.12, "lo": 278.36, "hi52": 408.61}, {"mkt": "美股/指數", "code": "TXN", "name": "德州儀器", "price": 284.52, "pct": 3.02, "hi": 284.67, "lo": 274.56, "hi52": 334.03}, {"mkt": "美股/指數", "code": "^SOX", "name": "費半", "price": 9228.145, "pct": 3.29, "hi": 9232.006, "lo": 8869.777, "hi52": 14655.29}, {"mkt": "美股/指數", "code": "^VIX", "name": "VIX恐慌指數", "price": 20.73, "pct": -5.04, "hi": 23.33, "lo": 20.47, "hi52": 40.03}, {"mkt": "美股/指數", "code": "HYG", "name": "高收益債ETF", "price": 76.34, "pct": 0.17, "hi": 76.4, "lo": 76.165, "hi52": 81.24}, {"mkt": "美股/指數", "code": "AMZN", "name": "亞馬遜", "price": 257.55, "pct": -0.72, "hi": 260.8, "lo": 254.09, "hi52": 287.2}, {"mkt": "美股/指數", "code": "MSFT", "name": "微軟", "price": 457.89, "pct": -3.98, "hi": 470.88, "lo": 453.55, "hi52": 559.15}, {"mkt": "美股/指數", "code": "AAPL", "name": "蘋果", "price": 352.27, "pct": -0.5, "hi": 353.845, "lo": 348.14, "hi52": 360.83}, {"mkt": "美股/指數", "code": "META", "name": "Meta", "price": 651.17, "pct": -1.43, "hi": 662.64, "lo": 639.751, "hi52": 779.82}, {"mkt": "美股/指數", "code": "TSLA", "name": "特斯拉", "price": 349.02, "pct": -4.3, "hi": 361.2, "lo": 348.17, "hi52": 498.83}];
 
   // 顯示順序：大盤 -> 美股 -> 上市 -> 上櫃（未知分類排在最後）
   const MARKET_ORDER = ['台灣大盤', '美股/指數', '台股上市', '台股上櫃'];
