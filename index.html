@@ -340,14 +340,14 @@
   <h1>📊 Multi-Agent 市場日報</h1>
   <div class="meta">
     <span id="genRelative">計算中…</span>
-    <span>｜生成時間 2026-12-29 08:10:02</span>
+    <span>｜生成時間 2026-12-29 08:33:35</span>
   </div>
   <div class="badges">
     <span class="pill-badge">📅 數據對應：12/28（一） 收盤</span>
-    <span class="pill-badge">🌍 地緣風險：低（無重大事件）</span>
-    <span class="pill-badge ">➡️ 市場情緒：neutral</span>
-    <span class="pill-badge" style="background:rgba(220,38,38,.22);border-color:rgba(220,38,38,.4)" title="1）「FFR判讀」段落不是本JSON的key，改不到。內文仍寫「偏向不降息」：漏掉Fed 12/09已升息25bp，3M與2Y高於FFR上限也比較像定價續升息；也沒有區分期限溢價與政策路徑預期。需人工修正。2）匯率表的DXY +0.004%，與EURUSD -0.318%、USDJPY +0.454%方向不一致，可能有資料時間窗或數值錯誤，需人工核對來源。3）流動性卡片的問題（模組文字，不在JSON內）：綜合評級標🔴危險，但其餘段落都判中性。D4把依FFR上限推估的SRF參考值寫成「Fed介入防線已迫近」。D2只憑EFFR-IORB持平於-1bp，就推論「銀行不願低於IORB放款」。ON RRP兩筆皆為$0.85B，卻寫「累降39.9%」，計算起點不明。讀者容易誤讀成系統性警訊。4）原報告中DXY新盤106.422、一年高點106.62、30日+2.32%、黃金新盤+0.37%，在可見資料中無法核對，已從文字刪除。5）模板問題：融資與個股表把12/28數據標為「今日」；「台幣/美元」「日圓/美元」標籤的幣別順序與代碼相反；上市法人分項加總為34.22億、合計列34.23億，未註明四捨五入。6）本輪外部資料核對（Gemini）失敗，沒有外部驗證結果。">⚠️ 本篇未完全通過三方審核</span>
-    
+    <span class="pill-badge">🌍 地緣風險：中（川普對台談話、古巴軍事打擊）</span>
+    <span class="pill-badge ">📉 市場情緒：risk-off</span>
+    <span class="pill-badge" style="background:rgba(220,38,38,.22);border-color:rgba(220,38,38,.4)" title="以下內容屬渲染模組文字，不是可修正的JSON欄位，本輪改不到，需人工處理：(1) FFR判讀以2Y高於FFR上限60bp推論「不降息」，未區分政策預期與期限溢價；「10Y、30Y觸及門檻」未定義門檻。(2) 流動性D2把持平的-1bp寫成「趨近零、銀行不願低於IORB放款」，證據不足。(3) D3稱「2日累降39.9%」，但卡片所列12/24與12/28的RRP都是8.5億美元，未標明比較基準，數字看起來自相矛盾。(4) D4寫「Fed介入防線已迫近」，但SRF是依FFR上限推估的參考值，距離3bp不代表介入迫近（評估段已部分修正，D4標語仍誤導）。另外，本輪Gemini外部資料核對失敗，關鍵數字未經外部驗證。market_sentiment改為中文描述，需工程端確認渲染是否接受非risk-on/off的值。">⚠️ 本篇未完全通過三方審核</span>
+    <span class="pill-badge" style="background:rgba(217,119,6,.2);border-color:rgba(217,119,6,.4)" title="古巴打擊（12/29 04:12）、高盛報告（12/29 06:00）、川普對台談話（12/29 06:50）與大摩報告（12/29 08:19）都晚於台股與美股12/28收盤，無法反映在12/28股價上。這是時間點不對齊，不是市場矛盾，這些消息要等今日開盤才會被定價。">❗ 時效備註</span>
   </div>
 </div>
 
@@ -371,9 +371,9 @@
   <section id="summary">
     <div class="card reveal">
       <h2><span class="dot"></span>🎯 執行摘要（Master Agent 深度分析）</h2>
-      <div class="exec-box">主軸：Fed於12/09升息25bp至4.0%～4.25%，核心PCE年增升至3.41%。3個月與2年期殖利率（4.46%、4.85%，12/24）都高於政策利率上限，市場傾向定價續升息。10年期殖利率5.04%、實質殖利率2.87%貼近一年高點。高利率同時壓抑股市估值、提高持有黃金的機會成本，並支撐美元。12/28盤面：加權-0.45%、櫃買-0.47%，屬小幅回落而非恐慌，國泰金-2.72%拖累金融股。費半+0.84%，但美光-1.81%、大型科技股多數下跌，漲勢不廣。VIX升至15.43（+4.12%），情緒略趨謹慎。黃金-1.2%。高收益債利差3.53%（12/24）與HYG -0.10%，未顯示明顯信用壓力。SOFR-IORB +7bp（12/24）仍低於15bp，可能含年末因素；跨年後若持續擴大，資金面偏緊會先壓抑高估值股與短天期債券。外資買超17.06億，籌碼未轉空。</div>
+      <div class="exec-box">偏防守，但不是全面拋售：上一交易日（12/28）加權-0.45%、櫃買-0.47%，VIX升至15.43（+4.12%），仍屬低檔；費半逆勢+0.84%，屬族群分化。主軸是利率壓力：Fed已於12/9升息25bp至4.0%～4.25%，核心PCE年增升至3.41%。10年期美債即時5.036%，實質殖利率2.87%（12/24）處近一年高檔，壓抑高估值科技股與不孳息的黃金，並支撐美元。截至12/24信用利差未擴大，當時尚未見信用壓力普遍升高。注意時間差：古巴打擊（04:12）、高盛（06:00）、對台談話（06:50）與大摩報告（08:19）都晚於12/28台美股收盤，前一盤行情尚未反映，今日台股開盤才是第一次定價；其中對台談話是半導體與台幣的主要事件風險。流動性模組列「危險」，主要是SOFR距推估的SRF參考值僅3bp，不代表Fed已介入；若跨年後SOFR-IORB續擴大，會先壓抑短端資金與高估值股，並支撐美元。</div>
       <div class="exec-sub-label">📊 數據面補充</div>
-      <div class="exec-sub">上一交易日（2026-12-28 週一）加權指數37870.34（-0.45%）、櫃買指數288.87（-0.47%），雙指數小幅走低，金融股偏弱。美股收盤費半+0.84%、VIX升至15.43（+4.12%），費半走強但美光走弱，屬分化而非恐慌。10年期美債殖利率5.04%，高檔壓抑估值。</div>
+      <div class="exec-sub">上一交易日（12/28）台股雙指數小跌，金融股領跌（國泰金-2.72%），台積電現股持平。外資買超上市17.06億，台幣卻貶至33.057。美股費半+0.84%、美光-1.81%，VIX升至15.43（+4.12%），半導體內部分化。美元指數貼近一年高點，金價-1.2%。</div>
     </div>
   </section>
 
@@ -381,12 +381,12 @@
     <div class="card reveal">
       <h2><span class="dot"></span>🔭 後市重點關注</h2>
       <ul class="watch-list">
-        <li>【台積電與櫃買】開盤後能否同步止穩，決定偏弱是否延續</li>
-        <li>【金融股】國泰金-2.72%，觀察富邦金、中信金是否續弱</li>
-        <li>【費半與美光】費半+0.84%、美光-1.81%，看記憶體鏈是否補跌</li>
-        <li>【10年期美債殖利率】5.04%高檔，續升會壓科技股估值與黃金</li>
-        <li>【USDTWD】33.057台幣偏貶，對照外資買賣超方向</li>
-        <li>【SOFR-IORB】+7bp（12/24）可能含年末因素；跨年後若持續擴大、逼近15bp，代表資金偏緊，會先壓短債與高估值股</li>
+        <li>【川普對台談話】盤前發酵，今日看台積電與外資是否轉賣</li>
+        <li>【台積電＋櫃買】若開低，看兩者能否同步止穩</li>
+        <li>【金融權值股】國泰金-2.72%，看弱勢是否擴散</li>
+        <li>【美元/台幣】DXY新盤106.422逼近高點，看台幣是否破33.06</li>
+        <li>【SOFR-IORB】利差+7bp，跨年前後看是否擴大</li>
+        <li>【美光與費半】美光-1.81%背離費半，看分化是否延續</li>
         
       </ul>
     </div>
@@ -397,14 +397,36 @@
   <section id="events">
     <div class="card reveal">
       <h2><span class="dot"></span>🚨 重大事件偵測（News Agent）</h2>
-      <p style="color:var(--muted);margin:0;font-size:13.5px">今日無重大突發事件</p>
+      <div class="event-card" style="border-left-color:var(--down)">
+        <span class="score-badge">4分</span>
+        <b>Trump’s Remarks on Taiwan Hint at Major Policy Change</b>
+        <p style="font-size:13px;margin:4px 0">美國對台政策若轉變，增添地緣政治風險，衝擊半導體與台股。</p>
+        <small>影響資產／分類：川普動態｜發布：12/29 06:50</small>
+      </div><div class="event-card" style="border-left-color:var(--down)">
+        <span class="score-badge">4分</span>
+        <b>Trump chose a limited strike on Cuba - but what comes next is unclear</b>
+        <p style="font-size:13px;margin:4px 0">報導指軍事打擊加劇地緣風險，引發避險情緒與市場短期波動。</p>
+        <small>影響資產／分類：川普動態｜發布：12/29 04:12</small>
+      </div>
     </div>
   </section>
 
   <section>
     <div class="card reveal">
       <h2><span class="dot"></span>📑 法人報告（外資評等/目標價變動）</h2>
-      <p style="color:var(--muted);margin:0;font-size:13.5px">近期無重要法人報告</p>
+      <div class="event-card" style="border-left-color:var(--down)">
+        <span class="score-badge">4分</span>
+        <span class="badge badge-high">總經</span>
+        <b><a href="https://tw.stock.yahoo.com/news/%E5%A4%A7%E6%91%A9%E6%8F%AD%E6%98%8E%E5%B9%B4%E7%BE%8E%E8%82%A1%E5%85%A9%E9%97%9C%E5%8D%A1-fed%E6%98%A5%E5%AD%A3%E5%89%8D%E6%81%90%E9%80%A3%E5%8D%87%E6%81%AF-ai%E5%B7%A8%E9%A0%AD%E9%9D%A2%E8%87%A8%E7%8F%BE%E9%87%91%E6%B5%81%E5%A4%A7%E8%80%83-001937271.html" target="_blank" rel="noopener">大摩揭明年美股兩關卡，Fed春季前恐連升息，AI巨頭面臨現金流大考</a></b>
+        <p style="font-size:13px;margin:4px 0">大摩警告Fed春季前恐連升息且AI面臨現金流大考，壓抑評價。</p>
+        <small>方向：利空｜發布：12/29 08:19</small>
+      </div><div class="event-card" style="border-left-color:var(--up)">
+        <span class="score-badge">3分</span>
+        <span class="badge badge-medium">個股</span>
+        <b><a href="https://tw.stock.yahoo.com/news/%E7%A9%A9%E4%BA%86-%E9%AB%98%E7%9B%9B%E9%80%86%E5%8B%A2%E5%96%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB3-500%E5%85%83-%E5%A5%B3%E8%82%A1%E7%A5%9E%E7%8B%82%E7%A0%B82%E5%8D%83%E8%90%AC%E7%BE%8E%E5%85%83-%E7%B6%B2%E7%9C%8B%E5%82%BB-220030337.html" target="_blank" rel="noopener">穩了？高盛逆勢喊台積電3,500元、女股神狂砸2千萬美元「網看傻：反指標合體」老先覺：跌破這數字再出手</a></b>
+        <p style="font-size:13px;margin:4px 0">高盛調升權值龍頭台積電目標價，正面看待AI長期需求。</p>
+        <small>方向：利多｜發布：12/29 06:00</small>
+      </div>
     </div>
   </section>
 
@@ -412,16 +434,16 @@
     <div class="card reveal">
       <h2><span class="dot"></span>📐 各類資產展望</h2>
       <div class="outlook-scroll">
-        <div class="outlook-item"><span class="name">台股</span><span class="dir ">⚪ 中立</span><p>費半+0.84%是與台積電、加權關聯最高的指標，TSM ADR僅-0.02%，電子權值的開盤壓力有限。但費半漲勢不廣（美光-1.81%、多數大型科技股下跌），NQ期貨較12/24跌0.31%，對電子股的支撐不宜高估。金融股偏弱（國泰金-2.72%、富邦金-1.61%、中信金-1.24%），是加權的弱點。背景是Fed剛升息、美債殖利率處於高檔，壓抑高估值電子股，也讓台幣偏貶（USDTWD 33.057）。籌碼面：上市三大法人合計買超34.23億、外資買超17.06億；上市融資減少26.62億，但上櫃融資增加5,511張，中小型股的槓桿仍在累積。多空互抵，維持中立。</p></div><div class="outlook-item"><span class="name">美股</span><span class="dir ">⚪ 中立</span><p>費半+0.84%，但大型科技股多數下跌（微軟-0.62%、蘋果-0.55%、Meta-1.06%、特斯拉-1.95%），美光也跌1.81%，NQ期貨較12/24跌0.31%，漲勢集中在部分半導體。主要壓力來自利率：Fed 12/09升息25bp，10年期殖利率5.04%、實質殖利率2.87%貼近一年高點，壓抑高估值股的評價。VIX升至15.43，仍屬溫和。高收益債利差3.53%（12/24）、HYG僅-0.10%，現有信用數據未顯示明顯壓力。方向主要由利率主導，維持中立。</p></div><div class="outlook-item"><span class="name">美元</span><span class="dir up">🟢 看多</span><p>美元的支撐來自政策與利差：Fed 12/09升息25bp，3個月與2年期殖利率（4.46%、4.85%）都高於政策利率上限，實質殖利率2.87%貼近一年高點，美元資產的相對收益仍高。不過DXY 12/28收盤106.064、僅+0.004%，當天近乎持平。匯率表中歐元-0.318%、日圓走貶（USDJPY +0.454%）理應推升DXY，兩組數字對不上，單日走勢不宜過度解讀。10年期殖利率當日僅+0.8bp，短線也沒有新的利率推力。美元偏強會壓抑黃金，並讓台幣偏貶（USDTWD 33.057）。</p></div><div class="outlook-item"><span class="name">原油</span><span class="dir ">⚪ 中立</span><p>WTI 79.89（-1.29%）、布蘭特87.99（-0.26%），WTI跌幅明顯較大，價差約8.1美元。當日DXY近乎持平（+0.004%），美元不是這次下跌的主因。本次沒有偵測到供給中斷或OPEC+相關新聞，資料中看不到供給面的新推力；現有數據也不足以確認需求轉弱，兩者跌幅差異的原因暫時無法判定。油價偏弱對通膨壓力略有舒緩，但10年期損益兩平通膨2.17%變化不大，不足以改變高利率主軸。維持中立。</p></div><div class="outlook-item"><span class="name">黃金</span><span class="dir down">🔴 看空</span><p>金價-1.2%至3603.1，白銀-2.009%跌得更多，金銀比由約85.3升至86.0，貴金屬同步走弱；但缺乏持倉與資金流數據，無法確認是部位出清。背景壓力明確：Fed 12/09升息，10年期實質殖利率2.87%（12/24）貼近一年高點2.95%、30日升8bp，提高了持有黃金的機會成本。不過當日DXY近乎持平、10年期殖利率僅+0.8bp，單日跌幅無法完全用美元或利率的當天變化解釋。VIX升至15.43屬溫和、HYG僅小跌，沒有看到股債同步拋售、搶現金的跡象。利率環境轉向前，方向偏空。</p></div>
+        <div class="outlook-item"><span class="name">台股</span><span class="dir ">⚪ 中立</span><p>上一交易日加權-0.45%、櫃買-0.47%；美股端費半+0.84%、台積電ADR僅-0.02%，沒有強烈補跌壓力，VIX 15.43也仍屬低檔。偏弱因素來自盤後消息：川普對台談話（06:50）在收盤後發布，今日開盤才會定價，可能壓抑半導體權值與台幣；美光-1.81%也提醒記憶體鏈出現分化。緩衝是12/28外資買超上市17.06億、投信買超23.44億。利空屬事件型且尚未經市場定價，今日（12/29）判斷中立偏弱。</p></div><div class="outlook-item"><span class="name">美股</span><span class="dir ">⚪ 中立</span><p>費半+0.84%顯示AI硬體仍有買盤，但VIX升至15.43（+4.12%）、10年期殖利率5.04%、大摩警告連升息，上檔受壓，多空拉鋸。</p></div><div class="outlook-item"><span class="name">美元</span><span class="dir up">🟢 看多</span><p>DXY收盤106.064，新盤即時106.422（+0.34%），逼近一年高點106.62。支撐來自兩面：一是Fed 12/9升息後美國利率維持高檔（10年期即時5.036%）；二是歐元兌美元1.0671（-0.318%）、日圓162.69（貶0.454%）同步走弱。但本報告沒有歐日利率或相關消息，無法判定哪一面是主因。反轉觀察：若10年期殖利率回落且DXY跌回106以下，視為驅動力轉弱。新盤即時價與大摩報告（08:19）的先後無法確認，暫不當作鷹派消息已被定價的證據。</p></div><div class="outlook-item"><span class="name">原油</span><span class="dir ">⚪ 中立</span><p>WTI 79.89（-1.29%）、布蘭特87.99（-0.26%）。12/28下跌時古巴打擊（12/29 04:12）尚未發生，本報告也沒有點名前一盤跌因的新聞，不宜歸因。古巴事件今日起才會被定價：若後續擴大、牽動區域航運或供給，才可能帶來風險溢價；目前供給未見中斷。另外美元偏強，對油價需求面構成壓力。方向待新盤價格與供給消息確認。</p></div><div class="outlook-item"><span class="name">黃金</span><span class="dir down">🔴 看空</span><p>金價-1.2%、白銀-2.009%，金銀比由約85.3升至86.0，顯示貴金屬整體走弱，彈性較大的白銀跌得更多；但缺乏部位資料，無法確認是擁擠部位出清。主要壓力來自利率與美元：10年期實質殖利率2.87%（12/24）接近一年高點2.95%、30日升8bp，DXY 30日+2.32%，加上Fed 12/9升息後偏鷹，都提高了不孳息黃金的持有成本。央行購金屬長期支撐，不改短期方向；白銀新盤即時+0.89%屬新一盤走勢，不代表反轉。</p></div>
       </div>
-      <div class="advice-box">💼 <b>操作建議：</b>台股（中立）：不追高也不追空。若開低後台積電與櫃買同步止穩，再依電子權值分批布局；若金融股續弱、費半漲勢不擴散，以降低部位為主，並留意上櫃融資增加帶來的中小型股波動。美股（中立）：在殖利率回落、VIX回落、漲勢擴散到大型科技股之前，不加碼。美元（看多）：依據是Fed升息與利差；若短端殖利率明顯回落，或歐元、日圓轉強，代表判斷失效。黃金（看空）：實質利率仍貼近一年高點、Fed剛升息，止跌條件（實質利率回落、美元轉弱、Fed轉鴿）目前都還沒出現。只觀察不抄底，也不以白銀替代。原油（中立）：沒有明確推手，觀望。</div>
+      <div class="advice-box">💼 <b>操作建議：</b>台股偏弱但不追空：若開低，先等台積電與櫃買同步止穩再評估；若外資轉賣超或對台談話擴大，降低半導體權值部位，不加碼。美股中立，費半強但10年期殖利率與VIX同步上升時不追高，待殖利率回落、美元轉弱、VIX回落三項同時出現再分批加碼。黃金看空，不搶反彈，也不碰波動更大的白銀；實質殖利率回落且DXY轉弱後再重評。美元偏多，若鷹派消息出現後美元不漲，視為驅動力失效。原油中立觀望，待供給面出現實質變化再判斷。</div>
     </div>
   </section>
 
   <section id="risk">
     <div class="card reveal">
       <h2><span class="dot"></span>⚠️ 主要風險因子</h2>
-      <span class="risk-tag risk-高"><b>長端殖利率與實質利率高檔</b>｜10年期殖利率5.04%、30年期5.43%，10年期實質殖利率2.87%（12/24）貼近一年高點2.95%。這會壓抑科技股估值與長債，也提高持有黃金的機會成本。</span><span class="risk-tag risk-高"><b>Fed甫升息、通膨黏性壓過就業疲弱</b>｜Fed 12/09以12–0全票升息25bp至4.0%～4.25%。核心PCE年增+3.41%（11月資料，前值+3.32%）再度加速；即使非農新增-6k（11月資料），Fed仍選擇升息，顯示目前把通膨擺在就業之前。3個月與2年期殖利率（4.46%、4.85%）都高於政策利率上限，市場傾向定價續升息。影響：股市估值缺乏寬鬆支撐，美元獲得利差支撐，黃金的機會成本上升。</span><span class="risk-tag risk-中"><b>金融權值股與台幣走弱</b>｜國泰金-2.72%，金融股是加權的弱點。USDTWD升至33.057（台幣貶值0.224%），反映美元的利差優勢。台幣貶值若延續，會壓低外資換回美元後的報酬、增加資金外流的誘因，對台股構成壓力。但12/28外資買超17.06億，尚未看到撤離，需對照後續買賣超。</span><span class="risk-tag risk-中"><b>半導體族群分化</b>｜費半+0.84%，美光卻-1.81%，記憶體與台股供應鏈未必同步轉強。若費半漲勢不擴散，電子權值股的支撐有限。</span>
+      <span class="risk-tag risk-高"><b>長端利率高檔＋Fed偏鷹（就業轉弱但通膨黏性）</b>｜Fed已於12/9升息25bp至4.0%～4.25%。11月非農-6k，但核心PCE年增3.41%（前值3.32%）仍在走高，通膨黏性讓Fed難以轉向，形成「就業轉弱、通膨未降」的停滯性通膨疑慮。大摩預估Fed春季前可能續升息，這是券商對未來的判斷，不是已發生的事實。傳導：10年期美債即時5.036%、30年期5.43%（12/24）壓抑美股與台股科技權值估值；實質殖利率2.87%處近一年高檔，提高黃金持有成本；美國利率優勢支撐美元。若後續通膨回落、降息預期回升，上述方向會反轉。</span><span class="risk-tag risk-中"><b>美對台政策不確定</b>｜川普對台談話（12/29 06:50，晚於收盤）暗示政策可能轉向，直接牽動外資對台灣半導體的風險評估。今日開盤先看台積電與半導體權值是否承壓；外資若轉為賣超，會同時壓抑台股與台幣。</span><span class="risk-tag risk-低"><b>古巴軍事行動後續不明</b>｜美國對古巴有限打擊（12/29 04:12）屬遠端地緣事件，對台股沒有直接傳導，主要影響全球避險情緒。若事件擴大，可能推升VIX、壓抑美股風險偏好，並為原油與黃金帶來避險買盤；目前供給未中斷，影響要等開盤確認。</span><span class="risk-tag risk-中"><b>美元強、亞幣弱</b>｜美元兌日圓162.69（日圓貶0.454%）、台幣33.057（貶0.224%）。亞幣走弱會讓外資持有台股的美元計價報酬縮水；12/28外資買超上市17.06億，台幣仍貶，若延續可能抑制外資加碼。金價受壓的主因是廣義美元偏強與實質利率高檔，不是亞幣本身。</span><span class="risk-tag risk-中"><b>半導體與金融權值分化</b>｜費半+0.84%但美光-1.81%，台股金融權值走弱。族群輪動不齊，指數難靠單一族群撐盤。</span>
     </div>
   </section>
 
@@ -534,14 +556,26 @@
         <div class="fx-chip"><b>歐元/美元 (EURUSD)</b>1.0671（-0.318%）</div>
         
       </div>
-      <div class="source-note">🕒 上一美股交易日（2026-12-28）收盤；擷取時間：2026-12-29 08:10（台灣時間）</div>
+      <div class="source-note">🕒 上一美股交易日（2026-12-28）收盤；擷取時間：2026-12-29 08:33（台灣時間）</div>
     </div>
   </section>
 
   <section id="news">
     <div class="card reveal">
       <h2><span class="dot"></span>🌐 今日高分新聞（≥4分）</h2>
-      <p style="color:var(--muted)">今日無高分新聞</p>
+      <div class="news-item">
+        <span class="news-score">4分</span><span class="news-cat">[川普動態]</span><span class="news-time">12/29 06:50</span>
+        <a href="https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html" target="_blank" rel="noopener">Trump’s Remarks on Taiwan Hint at Major Policy Change</a>
+        <p>美國對台政策若轉變，增添地緣政治風險，衝擊半導體與台股。</p>
+      </div><div class="news-item">
+        <span class="news-score">4分</span><span class="news-cat">[川普動態]</span><span class="news-time">12/29 04:12</span>
+        <a href="https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss" target="_blank" rel="noopener">Trump chose a limited strike on Cuba - but what comes next is unclear</a>
+        <p>報導指軍事打擊加劇地緣風險，引發避險情緒與市場短期波動。</p>
+      </div><div class="news-item">
+        <span class="news-score">4分</span><span class="news-cat">[法人報告]</span><span class="news-time">12/29 08:19</span>
+        <a href="https://tw.stock.yahoo.com/news/%E5%A4%A7%E6%91%A9%E6%8F%AD%E6%98%8E%E5%B9%B4%E7%BE%8E%E8%82%A1%E5%85%A9%E9%97%9C%E5%8D%A1-fed%E6%98%A5%E5%AD%A3%E5%89%8D%E6%81%90%E9%80%A3%E5%8D%87%E6%81%AF-ai%E5%B7%A8%E9%A0%AD%E9%9D%A2%E8%87%A8%E7%8F%BE%E9%87%91%E6%B5%81%E5%A4%A7%E8%80%83-001937271.html" target="_blank" rel="noopener">大摩揭明年美股兩關卡，Fed春季前恐連升息，AI巨頭面臨現金流大考</a>
+        <p>大摩警告Fed春季前恐連升息且AI面臨現金流大考，壓抑評價。</p>
+      </div>
     </div>
   </section>
 
@@ -592,7 +626,7 @@
 
 </div>
 
-<footer class="note">Generated by Multi-Agent System｜Stock Agent + News Agent + Master Agent（Gemini）｜2026-12-29 08:10:02</footer>
+<footer class="note">Generated by Multi-Agent System｜Stock Agent + News Agent + Master Agent（Gemini）｜2026-12-29 08:33:35</footer>
 
 <button class="scrolltop" id="scrollTopBtn" aria-label="回到頂部">↑</button>
 
@@ -624,7 +658,7 @@
   });
 
   // ---- relative time ----
-  const genDate = new Date('2026-12-29T08:10:02');
+  const genDate = new Date('2026-12-29T08:33:35');
   function updateRelative() {
     const diffMin = Math.max(0, Math.round((Date.now() - genDate.getTime()) / 60000));
     let txt;
